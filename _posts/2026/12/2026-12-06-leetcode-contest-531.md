@@ -1,6 +1,6 @@
 ---  
 layout: post  
-title: leetcode 周赛 530，排名84
+title: leetcode 周赛 531，排名84
 description: BFS、并查集、优先队列   
 keywords: 算法, leetcode, 算法比赛  
 tags: [算法, leetcode, 算法比赛]  
